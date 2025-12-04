@@ -5,6 +5,7 @@ l_CPF = []
 l_telefone = []
 registros = 0
 
+
 """Comandos descartados:"""
 
 """nasc = str(input("Digite a data de nascimento do aluno sem caractere especial (Exemplo: 0510): "))
